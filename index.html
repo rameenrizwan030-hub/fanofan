@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>FANoFAN | Quality Fans</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      scroll-behavior: smooth;
+      background-color: white;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      box-shadow: 0 5px 15px rgba(205, 78, 78, 0.2);
+    }
+
+    /* HERO SECTION */
+    .hero-section {
+      background-image: url('images/heroo.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: rgb(19, 16, 16);
+      padding: 130px 0 90px;
+      text-align: center;
+      position: relative;
+      height: 600px;
+    }
+
+    .hero-title {
+      font-size: 3rem;
+      font-weight: 800;
+      animation: slideDown 1s ease;
+    }
+
+    .hero-subtitle {
+      font-size: 1.2rem;
+      margin: 15px 0 30px;
+      animation: fadeIn 2s ease;
+    }
+
+    .hero-btn {
+      transition: 0.4s;
+    }
+
+    .hero-btn:hover {
+      transform: translateY(-5px) scale(1.05);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .herobutton {
+      background-color: #0056b3;
+      color: white;
+    }
+
+    .herobutton:hover {
+      background-color: lightgray;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    .about {
+      padding: 80px 60px;
+      background: #f7f7f7;
+    }
+
+    .about-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .about-image,
+    .about-text {
+      flex: 1 1 400px;
+    }
+
+    .about-image img {
+      width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .about-text h2 {
+      font-size: 40px;
+      margin-bottom: 20px;
+    }
+
+    .about-text p {
+      font-size: 16px;
+      color: #555;
+      line-height: 1.7;
+      margin-bottom: 15px;
+    }
+
+    /* PRODUCTS */
+    .product-card {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      transition: 0.3s;
+      margin-bottom: 30px;
+    }
+
+    .product-card:hover {
+      transform: scale(1.05);
+    }
+
+    .product-card img {
+      max-width: 100%;
+      height: 185px;
+      border-radius: 5px;
+    }
+
+    .product-card button {
+      background: #007bff;
+      color: #fff;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .product-card button:hover {
+      background: #0056b3;
+    }
+
+    /* SECTION TITLE */
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #0d6efd;
+      font-weight: 700;
+    }
+
+    /* GALLERY */
+    .products {
+      background: #fff;
+      border: 1px solid hsl(0, 10%, 72%);
+      border-radius: 8px;
+      padding: 10px;
+      text-align: center;
+      margin-bottom: 30px;
+      transition: 0.3s;
+    }
+
+    .products:hover {
+      transform: scale(1.05);
+    }
+
+    .products img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 5px;
+    }
+
+    .products button {
+      background: #007bff;
+      color: #fff;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .products button:hover {
+      background: #0056b3;
+    }
+
+    /* DOWNLOAD BUTTON */
+    .pdf {
+      background: #0d6efd;
+      color: black;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #0d6efd;
+      color: white;
+      padding: 10px;
+      text-align: center;
+    }
+
+    /* ANIMATIONS */
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateY(-50px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+    #fanpic{
+      height: 220px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home"><i class="bi bi-fan"></i> FANoFAN</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#categories">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#feedback">Feedback</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero-section">
+    <div class="container">
+      <h1 class="hero-title">Welcome to FANoFAN</h1>
+      <p class="hero-subtitle">Premium Ceiling, Table & Exhaust Fans</p>
+      <a href="#categories" class="btn herobutton">Explore Products</a>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="categories" class="py-5">
+    <h2 class="section-title">Our Products</h2>
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card">
+            <img src="images/product1.png" alt="Watch" class="pic">
+            <h5>Ceiling Fan</h5>
+            <p><b>Price:</b> Rs. 12,000</p>
+            <p>Speed:1200 RPM<br>Power:70W<br>Color:Black</p>
+            <button onclick="showmessage()">Add to Cart</button>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card">
+            <img src="images/exhaust2.jpg" alt="Shoes">
+            <h5>Exhaust Fan</h5>
+            <p><b>Price:</b> Rs. 9,000</p>
+            <p>Speed:900 RPM<br>Power:50W<br>Color:Grey</p>
+            <button onclick="showmessage()">Add to Cart</button>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card">
+            <img src="images/product3.jpg" alt="Bag">
+            <h5>Table Fan</h5>
+            <p><b>Price:</b> Rs. 9,000</p>
+            <p>Speed:900 RPM<br>Power:50W<br>Color:White</p>
+            <button onclick="showmessage()">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="about-container">
+      <div class="about-image">
+        <img src="images/about1.png" alt="food">
+      </div>
+      <div class="about-text">
+        <h2 class="section-title">About us</h2>
+        <p>at FanoFan company we sell top quality products, you can find variety of fans here.</p>
+        <p>FanoFan is trusted manufacturer of premium quality fans.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="py-5">
+    <h2 class="section-title">Our Gallery</h2>
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-4 col-md-6"><div class="products"><img src="images/ceilin fan1.png" alt="Ceiling Fan"><h3>Ceiling Fan</h3><p>Rs. 2500</p><button onclick="showmessage()">Add to Cart</button></div></div>
+        <div class="col-lg-4 col-md-6"><div class="products"><img src="images/ceilingfan2.jpg" alt="Ceiling Fan"><h3>Ceiling Fan</h3><p>Rs. 4000</p><button onclick="showmessage()">Add to Cart</button></div></div>
+        <div class="col-lg-4 col-md-6"><div class="products"><img src="images/ceiling fan3.jpg" alt="Ceiling Fan"><h3>Ceiling Fan</h3><p>Rs. 1500</p><button onclick="showmessage()">Add to Cart</button></div></div>
+        <div class="col-lg-4 col-md-6"><div class="products"><img src="images/table fan.jpg"  id="fanpic"><h3>Table Fan</h3><p>Rs. 10000</p><button onclick="showmessage()">Add to Cart</button></div></div>
+        <div class="col-lg-4 col-md-6"><div class="products"><img src="images/tablefan1.jpg" alt="Table Fan"><h3>Table Fan</h3><p>Rs. 10000</p><button onclick="showmessage()">Add to Cart</button></div></div>
+        <div class="col-lg-4 col-md-6"><div class="products"><img src="images/tablefan3.jpg" alt="Table Fan"><h3>Table Fan</h3><p>Rs. 10000</p><button onclick="showmessage()">Add to Cart</button></div></div>
+        <div class="col-lg-4 col-md-6"><div class="products"><img src="images/exhaust1 (1).jpg" alt="Exhaust Fan"><h3>Exhaust Fan</h3><p>Rs. 10000</p><button onclick="showmessage()">Add to Cart</button></div></div>
+        <div class="col-lg-4 col-md-6"><div class="products"><img src="images/product2.jpg" alt="Exhaust Fan"><h3>Exhaust Fan</h3><p>Rs. 10000</p><button onclick="showmessage()">Add to Cart</button></div></div>
+        <div class="col-lg-4 col-md-6"><div class="products"><img src="images/exhaust3.jpg" alt="Exhaust Fan"><h3>Exhaust Fan</h3><p>Rs. 10000</p><button onclick="showmessage()">Add to Cart</button></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section class="py-5 bg-light text-center">
+    <h2 class="section-title">Product Details</h2>
+    <a href="/FANoFAN company products detalis.pdf" class="btn pdf"><i class="bi bi-download"></i> Download PDF</a>
+  </section>
+
+  <!-- ADVERTISE -->
+  <section class="py-5">
+    <div class="container">
+      <h2 class="section-title">Why Choose Us</h2>
+      <div class="row text-center">
+        <div class="col-md-3"><i class="bi bi-tools fs-1"></i>
+          <p>Free Installation</p>
+        </div>
+        <div class="col-md-3"><i class="bi bi-shield-check fs-1"></i>
+          <p>2 Years Warranty</p>
+        </div>
+        <div class="col-md-3"><i class="bi bi-lightning fs-1"></i>
+          <p>Energy Saving</p>
+        </div>
+        <div class="col-md-3"><i class="bi bi-truck fs-1"></i>
+          <p>Nationwide Delivery</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEEDBACK -->
+  <section id="feedback" class="py-5">
+    <div class="container">
+      <h2 class="section-title">Feedback</h2>
+      <form onsubmit="return mydata()" class="col-md-6 mx-auto">
+        <input class="form-control mb-3" placeholder="Your Name" id="n1">
+        <input type="email" class="form-control mb-3" placeholder="Your Email" id="n2">
+        <textarea class="form-control mb-3" placeholder="Message" id="n1"></textarea>
+        <button class="btn btn-primary w-100">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <p>Email: info@fanofan.com | Phone: 0300-1234567</p>
+    <p>© 2026 FANoFAN</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    function showmessage() {
+      alert("ADDED")
+    }
+
+    function mydata() {
+      var USERNAME = document.getElementById("n1").value;
+      var PASSWORD = document.getElementById("n2").value;
+      if (USERNAME == " " || PASSWORD == "") {
+        alert("ALL FIELDS ARE MANDATORY");
+        return false;
+      } else {
+        return true;
+      }
+    }
+  </script>
+</body>
+
+</html>
